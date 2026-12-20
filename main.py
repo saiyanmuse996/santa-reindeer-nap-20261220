@@ -247,6 +247,7 @@ curve([(398,636),(394,668),(406,686)],9,C("#7fd4ff")); circle(408,692,10,C("#7fd
 def zed(x,y,w,h,col):
     line(x,y,x+w,y,13,col); line(x+w,y,x,y+h,13,col); line(x,y+h,x+w,y+h,13,col)
 zed(548,330,44,52,C("#dbeafe")); zed(622,238,58,68,C("#dbeafe"))
+star(500,272,12,GOLD)
 # dream bubble: carrot + warm stable
 circle(756,206,80,WHITE); ring(756,206,80,80,8,INK)
 circle(684,272,22,WHITE); circle(648,312,14,WHITE)
@@ -298,5 +299,6 @@ curve([(158,300),(214,316),(238,330)],44,RED)
 # snow fall foreground
 for _ in range(90):
     circle(random.uniform(0,1024),random.uniform(0,1024),random.uniform(2,4.5),WHITE)
+circle(240,930,5,WHITE); circle(820,940,5,WHITE)
 if __name__=="__main__":
     save()
